@@ -1,0 +1,10 @@
+.tracks-list {
+    list-style: none;
+}
+
+.no-tracks {
+    text-align: center;
+    font-size: 1.2rem;
+    opacity: 0.8;
+    margin: 50px 0;
+}
